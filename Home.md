@@ -1,7 +1,7 @@
 Welcome to the AES256-AES128-3DES-Python3.7 wiki!
 
 
-Chritopher Ijams
+Christopher Ijams
 2019 January 26th
 
 WILL DETECT ALTERATIONS VIA HMAC
